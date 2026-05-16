@@ -440,19 +440,24 @@ function About() {
                   <div className="mt-1 text-white/60">
                     Desarrollador Web · Full-stack
                   </div>
-                  <div className="mt-6 flex justify-center gap-3">
-                    {[Github, Instagram, Linkedin].map(
-                      (Icon, k) => (
-                        <a
-                          key={k}
-                          href="#"
-                          className="rounded-full border border-white/15 bg-white/5 p-2 text-white/70 hover:bg-white/10 hover:text-white"
-                        >
-                          <Icon className="size-4" />
-                        </a>
-                      ),
-                    )}
-                  </div>
+<div className="mt-6 flex justify-center gap-3">
+  <a
+    href="https://github.com/miguelpdv-lgtm"
+    target="_blank"
+    rel="noreferrer"
+    className="rounded-full border border-white/15 bg-white/5 p-2 text-white/70 hover:bg-white/10 hover:text-white"
+  >
+    <Github className="size-4" />
+  </a>
+  <a
+    href="https://www.instagram.com/posada_encrisis/"
+    target="_blank"
+    rel="noreferrer"
+    className="rounded-full border border-white/15 bg-white/5 p-2 text-white/70 hover:bg-white/10 hover:text-white"
+  >
+    <Instagram className="size-4" />
+  </a>
+</div>
                 </div>
               </div>
             </div>
